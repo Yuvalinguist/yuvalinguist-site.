@@ -200,3 +200,10 @@ footer.wrap {
     padding-bottom: 20px;
   }
 }
+.ipa {
+  font-size: 20px;
+  font-weight: normal;
+  color: #777777;
+  display: inline-block;
+  margin-left: 10px;
+}
