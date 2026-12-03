@@ -177,12 +177,12 @@ footer {
 /* Improved page spacing */
 
 header.wrap {
-  padding-top: 40px;
+  padding-top: 30px;
 }
 
 main.wrap {
   padding-top: 20px;
-  padding-bottom: 40px;
+  padding-bottom: 30px;
 }
 
 footer.wrap {
@@ -192,11 +192,11 @@ footer.wrap {
 
 @media (max-width: 650px) {
   header.wrap {
-    padding-top: 30px;
+    padding-top: 15px;
   }
 
   main.wrap {
-    padding-top: 28px;
-    padding-bottom: 40px;
+    padding-top: 14px;
+    padding-bottom: 20px;
   }
 }
